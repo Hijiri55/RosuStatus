@@ -1,6 +1,6 @@
 ## 導入方法
 
-Paper 26.3で動作確認済みです。
+Paper・Spigot・Purpur 26.3で動作確認済みです。
 
 1. `RosuStatus-0.1.0.jar` をサーバーの `plugins` フォルダに入れます。
 2. サーバーを一度起動します。初回起動後に `plugins/RosuStatus/config.yml` が作成されます。
@@ -14,7 +14,7 @@ Discord Webhook URLは秘密情報です。公開ページには載せないで�
 
 ## Installation
 
-Tested with Paper 26.3.
+Tested with Paper, Spigot, and Purpur 26.3.
 
 1. Place `RosuStatus-0.1.0.jar` in the server's `plugins` folder.
 2. Start the server once. The plugin creates `plugins/RosuStatus/config.yml` on first startup.
