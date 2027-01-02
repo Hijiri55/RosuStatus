@@ -29,6 +29,10 @@ Discordへの通知を利用するには、Discord Webhookの設定が必要で�
 
 - Webhook URLは第三者に公開しないでください。
 - Webhook URLが漏洩した場合は、Discord側で再生成してください。
+
+## ライセンス / License
+このプラグインは [MIT License](LICENSE) のもとで公開されています（著作権表示を残せば、個人・商用サーバー問わず自由にご利用・改変いただけます）。
+
 ## Installation
 
 Tested with Paper, Spigot, and Purpur 26.3.
@@ -61,6 +65,8 @@ Once configured, RosuStatus will send notifications to your Discord channel.
 - Do not share your Webhook URL with anyone.
 - If your Webhook URL is exposed, regenerate it through Discord.
 
+## License
+This plugin is licensed under the [MIT License](LICENSE). You are free to use and modify it for both personal and commercial servers as long as you retain the copyright notice.
 ## Author / Links
 
 * Developed by: [Hijiri55](https://github.com/Hijiri55)
