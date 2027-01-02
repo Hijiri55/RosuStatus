@@ -32,6 +32,7 @@ Discordへの通知を利用するには、Discord Webhookの設定が必要で�
 ## 制作者 / リンク
 
 * 制作者: [Hijiri55](https://github.com/Hijiri55)
+* リポジトリ: [GitHub](https://github.com/Hijiri55/RosuStatus)
 
 ## ライセンス / License
 このプラグインは [MIT License](LICENSE) のもとで公開されています（著作権表示を残せば、個人・商用サーバー問わず自由にご利用・改変いただけます）。
@@ -73,3 +74,4 @@ This plugin is licensed under the [MIT License](LICENSE). You are free to use an
 ## Author / Links
 
 * Developed by: [Hijiri55](https://github.com/Hijiri55)
+* Repository: [GitHub](https://github.com/Hijiri55/RosuStatus)
