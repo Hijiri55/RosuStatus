@@ -29,6 +29,10 @@ Discordへの通知を利用するには、Discord Webhookの設定が必要で�
 
 - Webhook URLは第三者に公開しないでください。
 - Webhook URLが漏洩した場合は、Discord側で再生成してください。
+## 制作者 / リンク
+
+* 制作者: [Hijiri55](https://github.com/Hijiri55)
+* ソースコード: [GitHub リポジトリ](https://github.com/Hijiri55/RosuStatus)
 
 ## ライセンス / License
 このプラグインは [MIT License](LICENSE) のもとで公開されています（著作権表示を残せば、個人・商用サーバー問わず自由にご利用・改変いただけます）。
