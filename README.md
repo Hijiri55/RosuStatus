@@ -70,6 +70,6 @@ Once configured, RosuStatus will send notifications to your Discord channel.
 
 ## License
 This plugin is licensed under the [MIT License](LICENSE). You are free to use and modify it for both personal and commercial servers as long as you retain the copyright notice.
-## Links 
+## Author  
 
 * Developed by: [Hijiri55](https://github.com/Hijiri55)
