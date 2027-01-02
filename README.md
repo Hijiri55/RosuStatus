@@ -60,3 +60,8 @@ Once configured, RosuStatus will send notifications to your Discord channel.
 
 - Do not share your Webhook URL with anyone.
 - If your Webhook URL is exposed, regenerate it through Discord.
+
+## Author / Links
+
+* Developed by: [Hijiri55](https://github.com/Hijiri55)
+* Source Code: [GitHub Repository](https://github.com/Hijiri55/RosuStatus)
